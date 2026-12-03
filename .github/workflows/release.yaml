@@ -108,7 +108,7 @@ jobs:
         env:
           SOLR_DOCKER_IMAGE_REPO: ${{ github.repository }}
           SOLR_DOCKER_IMAGE_TAG: ${{ env.VERSION }}
-          SOLR_DOCKER_BASE_IMAGE: eclipse-temurin:21-jre-jammy
+          SOLR_DOCKER_BASE_IMAGE: eclipse-temurin:21.0.13.1_2-jre-jammy@sha256:a1f290685211bdddc1bae17d9de360807e6e2c21db84111d9420416786905e9c
           SOLR_DOCKER_DIST: full
 
       - name: Prepare multi-arch Docker build
